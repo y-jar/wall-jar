@@ -139,16 +139,6 @@
       "eldenring"
     ]
   },
-  "Fern_bussin-by-wisper.png": {
-    "filename": "Fern_bussin-by-wisper.png",
-    "dir": "wall-bin",
-    "size": 6678848,
-    "ext": "png",
-    "tags": [
-      "by-wisper",
-      "desktop"
-    ]
-  },
   "Gruvbox_Lines-by-UNKNOWN.png": {
     "filename": "Gruvbox_Lines-by-UNKNOWN.png",
     "dir": "wall-bin",
@@ -208,25 +198,6 @@
     "ext": "png",
     "tags": [
       "by-hiroki",
-      "desktop"
-    ]
-  },
-  "anime-girl-sky-clouds-by-防_者.jpg": {
-    "filename": "anime-girl-sky-clouds-by-防_者.jpg",
-    "dir": "wall-bin",
-    "size": 1511641,
-    "ext": "jpg",
-    "tags": [
-      "anime",
-      "desktop"
-    ]
-  },
-  "berserk_wall_logo-by-三浦建太郎.png": {
-    "filename": "berserk_wall_logo-by-三浦建太郎.png",
-    "dir": "wall-bin",
-    "size": 445072,
-    "ext": "png",
-    "tags": [
       "desktop"
     ]
   },
@@ -429,16 +400,6 @@
       "desktop"
     ]
   },
-  "hello_i_am_your_wallpaper-by-ClaymoreCCCLX.png": {
-    "filename": "hello_i_am_your_wallpaper-by-ClaymoreCCCLX.png",
-    "dir": "wall-bin",
-    "size": 417888,
-    "ext": "png",
-    "tags": [
-      "by-claymoreccclx",
-      "desktop"
-    ]
-  },
   "home127-dark-from-alexandrosliaskos.jpg": {
     "filename": "home127-dark-from-alexandrosliaskos.jpg",
     "dir": "wall-bin",
@@ -456,6 +417,16 @@
     "ext": "jpg",
     "tags": [
       "by-francesco",
+      "desktop"
+    ]
+  },
+  "lavender-by-UNKNOWN.jpg": {
+    "filename": "lavender-by-UNKNOWN.jpg",
+    "dir": "wall-bin",
+    "size": 2746666,
+    "ext": "jpg",
+    "tags": [
+      "by-unknown",
       "desktop"
     ]
   },
@@ -564,6 +535,16 @@
       "desktop"
     ]
   },
+  "skyscraper-by-Gracile.jpg": {
+    "filename": "skyscraper-by-Gracile.jpg",
+    "dir": "wall-bin",
+    "size": 2167591,
+    "ext": "jpg",
+    "tags": [
+      "by-gracile",
+      "desktop"
+    ]
+  },
   "snowClimb-by-evgeny_romanov.jpg": {
     "filename": "snowClimb-by-evgeny_romanov.jpg",
     "dir": "wall-bin",
@@ -593,16 +574,6 @@
       "by-sephiroth",
       "desktop",
       "sunset"
-    ]
-  },
-  "v1_ultrakill-by-Astronowo.png": {
-    "filename": "v1_ultrakill-by-Astronowo.png",
-    "dir": "wall-bin",
-    "size": 1238776,
-    "ext": "png",
-    "tags": [
-      "by-astronowo",
-      "desktop"
     ]
   },
   "whispers-Wiesenfeld.webp": {
@@ -851,6 +822,16 @@
     "tags": [
       "abstract",
       "by-sinicism",
+      "phone"
+    ]
+  },
+  "artwork-by-Lou_li.jpg": {
+    "filename": "artwork-by-Lou_li.jpg",
+    "dir": "wall-phone-bin",
+    "size": 641189,
+    "ext": "jpg",
+    "tags": [
+      "by-lou",
       "phone"
     ]
   },
